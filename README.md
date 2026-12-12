@@ -1,6 +1,6 @@
 # 口罩即時查 Mask Map (Taiwan)
 
-![口罩即時查](https://raw.githubusercontent.com/hannoeru/Mask-Map/master/doce/img/screenshot.png)
+![口罩即時查](https://raw.githubusercontent.com/hannoeru/Mask-Map/main/doce/img/screenshot.png)
 
 ## Data from
 
@@ -34,7 +34,7 @@ npm run lint
 
 ## Deploy
 
-The site is a Cloudflare Worker with static assets, set up in `cloudflare.config.ts`. Workers Builds deploys it from `master` with the `cf` CLI.
+The site is a Cloudflare Worker with static assets, set up in `cloudflare.config.ts`. Workers Builds deploys it from `main` with the `cf` CLI.
 
 To check a deploy without uploading:
 
