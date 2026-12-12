@@ -2,6 +2,7 @@
   "name": "vue-mask",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "packageManager": "npm@10.9.9",
   "engines": {
     "node": ">=20"
@@ -11,7 +12,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint --ext .js,.vue src",
-    "deploy": "git push origin :gh-pages && git subtree push --prefix dist origin gh-pages",
+    "deploy": "cf deploy",
+    "deploy:preview": "cf previews deploy",
     "test": "echo 'skip tests (there is no test)'"
   },
   "dependencies": {
@@ -28,11 +30,13 @@
     "vue2-perfect-scrollbar": "1.5.2"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.3",
     "@vitejs/plugin-vue2": "2.3.4",
+    "cf": "1.1.0",
     "eslint": "8.57.1",
     "eslint-plugin-vue": "7.20.0",
     "sass": "1.77.8",
-    "vite": "6.4.4"
+    "vite": "7.3.8"
   },
   "eslintConfig": {
     "root": true,
