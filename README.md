@@ -31,3 +31,20 @@ npm run build
 ```
 npm run lint
 ```
+
+## Deploy
+
+The site is a Cloudflare Worker with static assets, set up in `cloudflare.config.ts`. Workers Builds deploys it from `master` with the `cf` CLI.
+
+To check a deploy without uploading:
+
+```
+npx cf deploy --dry-run
+```
+
+To deploy a preview of the current branch, or to deploy to production:
+
+```
+npm run deploy:preview
+npm run deploy
+```
